@@ -1,0 +1,48 @@
+# Logs — Windows, macOS, Linux e .NET
+
+# Comum a todos os sistemas
+*.log
+*.log.*
+logs/
+**/logs/
+
+# Windows
+*.etl
+*.evtx
+*.wer
+*.dmp
+DumpStack.log.tmp
+setupact.log
+setuperr.log
+
+# macOS
+*.crash
+*.diag
+*.ips
+DiagnosticReports/
+**/DiagnosticReports/
+
+# Linux
+*.journal
+syslog
+syslog.*
+kern.log
+kern.log.*
+auth.log
+auth.log.*
+daemon.log
+daemon.log.*
+messages
+messages.*
+
+# .NET / MSBuild / NuGet
+bin/
+obj/
+*.binlog
+*.tlog
+msbuild.log
+nuget.log
+dotnet-*.log
+TestResults/
+**/TestResults/
+*.trx
